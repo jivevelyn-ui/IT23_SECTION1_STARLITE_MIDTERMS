@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | 10RCDG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/10rcdglogo.png" alt="10RCDG Logo">
+            <div>
+                <h2>10RCDG</h2>
+                <p>10th Regional Community Defense Group</p>
+            </div>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="aboutUs.html">About Us</a></li>
+            <li><a href="contactUs.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div>
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>CONTACT US</h1>
+            <p>Connect with 10RCDG and its Community Defense Centers.</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+
+        <div class="section-title">
+            <h2>Official Contact Directory</h2>
+            <p>Contact information for the organization and its CDCs.</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <article class="contact-card">
+                <img src="images/10rcdglogo.png" alt="10RCDG Logo">
+                <h3>10RCDG Headquarters</h3>
+                <p><strong>Email:</strong> To be provided</p>
+                <p><strong>Phone:</strong> To be provided</p>
+                <p><strong>Address:</strong> To be provided</p>
+            </article>
+
+            <article class="contact-card">
+                <h3>1001st CDC</h3>
+                <p><strong>Email:</strong> To be provided</p>
+                <p><strong>Phone:</strong> To be provided</p>
+                <p><strong>Address:</strong> To be provided</p>
+            </article>
+
+            <article class="contact-card">
+                <h3>1002nd CDC</h3>
+                <p><strong>Email:</strong> To be provided</p>
+                <p><strong>Phone:</strong> To be provided</p>
+                <p><strong>Address:</strong> To be provided</p>
+            </article>
+
+            <article class="contact-card">
+                <img src="images/1003rdcdclogo.png" alt="1003rd CDC Logo">
+                <h3>1003rd CDC</h3>
+                <p><strong>Email:</strong> To be provided</p>
+                <p><strong>Phone:</strong> To be provided</p>
+                <p><strong>Address:</strong> To be provided</p>
+            </article>
+
+            <article class="contact-card">
+                <h3>1004th CDC</h3>
+                <p><strong>Email:</strong> To be provided</p>
+                <p><strong>Phone:</strong> To be provided</p>
+                <p><strong>Address:</strong> To be provided</p>
+            </article>
+
+            <article class="contact-card">
+                <h3>Website Administrator</h3>
+                <p><strong>Name:</strong> Website Administrator</p>
+                <p><strong>Email:</strong> To be provided</p>
+                <p><strong>Purpose:</strong> Website inquiries and feedback</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="contact-form-section">
+
+        <div class="section-title">
+            <h2>Send Us a Message</h2>
+            <p>For inquiries and website-related concerns.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName"
+                   name="fullName" required
+                   placeholder="Enter your full name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   name="email" required
+                   placeholder="Enter your email address">
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject"
+                   name="subject" required
+                   placeholder="Enter your subject">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message"
+                      rows="5" required
+                      placeholder="Write your message"></textarea>
+
+            <button type="submit" class="btn">
+                Submit Message
+            </button>
+
+            <p id="formMessage" role="status" aria-live="polite"></p>
+
+        </form>
+
+        <p class="form-note">
+            Demonstration form only. Messages are not sent or stored.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>10RCDG</h3>
+    <p>10th Regional Community Defense Group</p>
+    <p>© 2026 10RCDG. All Rights Reserved.</p>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>
