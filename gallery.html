@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | 10RCDG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/10rcdglogo.png" alt="10RCDG Logo">
+            <div>
+                <h2>10RCDG</h2>
+                <p>10th Regional Community Defense Group</p>
+            </div>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="aboutUs.html">About Us</a></li>
+            <li><a href="contactUs.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div>
+            <p class="eyebrow">CAPTURING EVERY MOMENT</p>
+            <h1>PHOTO & VIDEO GALLERY</h1>
+            <p>A collection of ROTC events, activities,
+               and memorable moments.</p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+
+        <div class="section-title">
+            <h2>Our Activity Highlights</h2>
+            <p>Explore the activities of ROTC units across Region 10.</p>
+        </div>
+
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="training">Training</button>
+            <button class="filter-btn" data-filter="ceremony">Ceremonies</button>
+            <button class="filter-btn" data-filter="community">CMO Activities</button>
+        </div>
+
+        <div class="gallery-grid">
+
+            <article class="gallery-item" data-category="training">
+                <button class="gallery-open"
+                        data-image="images/background.png"
+                        data-caption="ROTC Training Activities">
+                    <img src="images/background.png"
+                         alt="Replace with ROTC training photo">
+                    <span>ROTC Training</span>
+                </button>
+            </article>
+
+            <article class="gallery-item" data-category="ceremony">
+                <button class="gallery-open"
+                        data-image="images/background.png"
+                        data-caption="ROTC Graduation Ceremony">
+                    <img src="images/background.png"
+                         alt="Replace with graduation photo">
+                    <span>Graduation Ceremony</span>
+                </button>
+            </article>
+
+            <article class="gallery-item" data-category="community">
+                <button class="gallery-open"
+                        data-image="images/background.png"
+                        data-caption="Community Outreach Activities">
+                    <img src="images/background.png"
+                         alt="Replace with CMO activity photo">
+                    <span>CMO Activities</span>
+                </button>
+            </article>
+
+            <article class="gallery-item" data-category="training">
+                <button class="gallery-open"
+                        data-image="images/background.png"
+                        data-caption="Regular ROTC Instruction">
+                    <img src="images/background.png"
+                         alt="Replace with ROTC instruction photo">
+                    <span>Regular ROTC Instruction</span>
+                </button>
+            </article>
+
+            <article class="gallery-item" data-category="ceremony">
+                <button class="gallery-open"
+                        data-image="images/background.png"
+                        data-caption="Pinning of Ranks">
+                    <img src="images/background.png"
+                         alt="Replace with rank pinning photo">
+                    <span>Pinning of Ranks</span>
+                </button>
+            </article>
+
+            <article class="gallery-item" data-category="community">
+                <button class="gallery-open"
+                        data-image="images/background.png"
+                        data-caption="ROTC Community Activities">
+                    <img src="images/background.png"
+                         alt="Replace with community activity photo">
+                    <span>Community Activities</span>
+                </button>
+            </article>
+
+        </div>
+
+        <div class="facebook-gallery">
+            <h2>More Photos and Videos</h2>
+            <p>Visit the official Facebook pages of the
+               respective ROTC units for more activity coverage.</p>
+            <a href="#" class="btn facebook-link">
+                Visit Facebook Page
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox" id="lightbox"
+     role="dialog" aria-modal="true"
+     aria-label="Gallery image" hidden>
+
+    <button class="lightbox-close" aria-label="Close image">×</button>
+
+    <img id="lightboxImage" src="" alt="Selected gallery image">
+
+    <p id="lightboxCaption"></p>
+</div>
+
+<footer>
+    <h3>10RCDG</h3>
+    <p>10th Regional Community Defense Group</p>
+    <p>© 2026 10RCDG. All Rights Reserved.</p>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>
