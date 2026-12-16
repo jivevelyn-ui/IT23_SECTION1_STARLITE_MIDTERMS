@@ -84,7 +84,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .hero-shade {
   position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(90deg, rgba(8,31,92,.97) 0%, rgba(8,31,92,.83) 48%, rgba(8,31,92,.30) 100%);
+  background: linear-gradient(90deg, rgba(8,31,92,.97) 0%, rgba(8,31,92,.83) 48%, rgba(255, 255, 255, 0.3) 100%);
 }
 .hero-content { padding-block: 78px; }
 .eyebrow {
@@ -341,4 +341,233 @@ h1, h2, h3, h4,
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     letter-spacing: 0.3px;
+}
+
+/* FIX: HERO TEXT COLOR */
+
+.hero h1 {
+    color: #FFFFFF !important;
+}
+
+.hero h1 span {
+    color: #BAD6EB !important;
+}
+
+.hero .eyebrow {
+    color: #BAD6EB !important;
+}
+
+.hero .hero-copy {
+    color: #FFFFFF !important;
+}
+
+.hero .btn-primary {
+    background-color: #BAD6EB;
+    color: #081F5C !important;
+}
+
+.hero .btn-primary:hover {
+    background-color: #D0E3FF;
+    color: #081F5C !important;
+}
+
+/* =====================================
+   INNER PAGE HERO HEADINGS
+===================================== */
+
+.page-hero h1 {
+    color: #081F5C !important;
+}
+
+.page-hero .eyebrow {
+    color: #081F5C;
+}
+
+/* Keep homepage hero text white */
+
+.hero h1 {
+    color: #FFFFFF !important;
+}
+
+.hero .eyebrow {
+    color: #BAD6EB;
+}
+
+
+/* =====================================
+   CONTACT FORM BUTTON
+===================================== */
+
+.contact-form button,
+#contactForm button[type="submit"] {
+    display: inline-block;
+    background-color: #081F5C !important;
+    color: #FFFFFF !important;
+
+    padding: 15px 28px;
+    border: 2px solid #081F5C;
+    border-radius: 5px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button hover */
+
+.contact-form button:hover,
+#contactForm button[type="submit"]:hover {
+    background-color: #334EAC !important;
+    border-color: #334EAC;
+    color: #FFFFFF !important;
+    transform: translateY(-2px);
+}
+
+/* Keyboard accessibility */
+
+.contact-form button:focus-visible,
+#contactForm button[type="submit"]:focus-visible {
+    outline: 3px solid #7096D1;
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   CONTACT FORM INPUT FOCUS
+===================================== */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #334EAC;
+    box-shadow: 0 0 0 3px rgba(51, 78, 172, 0.15);
+}
+
+/* =====================================
+   ALL INNER PAGE HERO TEXT
+===================================== */
+
+.page-hero h1 {
+    color: #FFFFFF !important;
+}
+
+.page-hero .eyebrow {
+    color: #D0E3FF !important;
+}
+
+.page-hero p {
+    color: #FFFFFF !important;
+}
+
+/* Homepage hero remains white too */
+
+.hero h1 {
+    color: #FFFFFF !important;
+}
+
+/* =====================================
+   FOOTER - SOLID NAVY BACKGROUND
+===================================== */
+
+footer {
+    background-color: #081F5C !important;
+    color: #FFFFFF !important;
+    padding: 50px 10% 20px;
+}
+
+footer h3,
+footer p,
+footer a {
+    color: #FFFFFF !important;
+}
+
+footer a:hover {
+    color: #BAD6EB !important;
+}
+
+/* Footer bottom copyright */
+.footer-bottom {
+    background-color: #061744;
+    color: #BAD6EB !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* =====================================
+   NBSC BRIEF HISTORY
+===================================== */
+
+.history-section {
+    background: #F7F2EB;
+}
+
+.history-content {
+    max-width: 900px;
+    margin: 45px auto 0;
+    display: grid;
+    gap: 20px;
+}
+
+.history-card {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 25px;
+    align-items: start;
+    background: #FFFFFF;
+    padding: 30px;
+    border-left: 5px solid #334EAC;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(8, 31, 92, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.history-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(8, 31, 92, 0.12);
+}
+
+.history-year {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #334EAC;
+    letter-spacing: 1px;
+}
+
+.history-card h3 {
+    color: #081F5C;
+    margin-bottom: 10px;
+}
+
+.history-card p {
+    color: #333333;
+    line-height: 1.8;
+}
+
+.history-note {
+    max-width: 900px;
+    margin: 30px auto 0;
+    padding: 20px;
+    background: #D0E3FF;
+    color: #081F5C;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE HISTORY */
+
+@media (max-width: 600px) {
+    .history-card {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 22px;
+    }
+
+    .history-year {
+        font-size: 1rem;
+    }
 }
