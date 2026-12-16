@@ -1,157 +1,43 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery | 10RCDG</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photo gallery of NBSC ROTC Unit activities.">
+  <title>Gallery | NBSC ROTC Unit</title><link rel="stylesheet" href="style.css"><script src="javascript.js" defer></script>
 </head>
 <body>
-
-<header>
-    <nav class="navbar">
-        <div class="logo">
-            <img src="images/10rcdglogo.png" alt="10RCDG Logo">
-            <div>
-                <h2>10RCDG</h2>
-                <p>10th Regional Community Defense Group</p>
-            </div>
-        </div>
-
-        <button class="menu-toggle" aria-label="Toggle navigation"
-                aria-expanded="false">☰</button>
-
-        <ul class="nav-links">
-            <li><a href="home.html">Home</a></li>
-            <li><a href="news.html">News</a></li>
-            <li><a href="gallery.html" class="active">Gallery</a></li>
-            <li><a href="aboutUs.html">About Us</a></li>
-            <li><a href="contactUs.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-
-<main>
-
-    <section class="page-hero">
-        <div>
-            <p class="eyebrow">CAPTURING EVERY MOMENT</p>
-            <h1>PHOTO & VIDEO GALLERY</h1>
-            <p>A collection of ROTC events, activities,
-               and memorable moments.</p>
-        </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="home.html"><img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit logo"><span><strong>NBSC ROTC UNIT</strong><small>Northern Bukidnon State College</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+    <ul class="nav-links" id="primary-nav"><li><a href="home.html">Home</a></li><li><a href="aboutUs.html">About Us</a></li><li><a href="activities.html">Activities</a></li><li><a href="news.html">News</a></li><li><a class="active" aria-current="page" href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button>
+  </nav></header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><p class="eyebrow">CAPTURING EVERY MOMENT</p><h1>PHOTO GALLERY</h1><p>A visual collection of NBSC ROTC activities and events.</p></div></section>
+    <section class="section container">
+      <div class="section-heading"><p class="eyebrow">OUR MOMENTS</p><h2>Activity Highlights</h2><p>Select a category or open a photograph to view it larger.</p></div>
+      <div class="gallery-filters" role="group" aria-label="Filter gallery">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="training" aria-pressed="false">Training</button>
+        <button class="filter-btn" type="button" data-filter="ceremony" aria-pressed="false">Ceremonies</button>
+        <button class="filter-btn" type="button" data-filter="community" aria-pressed="false">Community</button>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item" data-category="training"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC training activity"><img src="images/background.png" alt="Cadets participating in a training activity" loading="lazy"><span>ROTC Training</span></button></figure>
+        <figure class="gallery-item" data-category="ceremony"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC ceremony"><img src="images/background.png" alt="Cadets participating in a formal ceremony" loading="lazy"><span>Unit Ceremony</span></button></figure>
+        <figure class="gallery-item" data-category="community"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC community activity"><img src="images/background.png" alt="Participants during a community activity" loading="lazy"><span>Community Activity</span></button></figure>
+        <figure class="gallery-item" data-category="training"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC unit activity"><img src="images/background.png" alt="Group of cadets at a unit activity" loading="lazy"><span>Unit Activity</span></button></figure>
+        <figure class="gallery-item" data-category="ceremony"><button class="gallery-open" type="button" data-image="images/nbscrotcu_logo.png" data-caption="Organizational identification"><img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit emblem" loading="lazy"><span>NBSC ROTC Emblem</span></button></figure>
+        <figure class="gallery-item" data-category="community"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC community participation"><img src="images/background.png" alt="Community participation placeholder image" loading="lazy"><span>Community Participation</span></button></figure>
+      </div>
+      <p class="notice">Replace sample and placeholder images with photographs you are permitted to use. Add accurate captions and photo credits where needed.</p>
     </section>
-
-    <section class="gallery-section">
-
-        <div class="section-title">
-            <h2>Our Activity Highlights</h2>
-            <p>Explore the activities of ROTC units across Region 10.</p>
-        </div>
-
-        <div class="gallery-filters">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="training">Training</button>
-            <button class="filter-btn" data-filter="ceremony">Ceremonies</button>
-            <button class="filter-btn" data-filter="community">CMO Activities</button>
-        </div>
-
-        <div class="gallery-grid">
-
-            <article class="gallery-item" data-category="training">
-                <button class="gallery-open"
-                        data-image="images/background.png"
-                        data-caption="ROTC Training Activities">
-                    <img src="images/background.png"
-                         alt="Replace with ROTC training photo">
-                    <span>ROTC Training</span>
-                </button>
-            </article>
-
-            <article class="gallery-item" data-category="ceremony">
-                <button class="gallery-open"
-                        data-image="images/background.png"
-                        data-caption="ROTC Graduation Ceremony">
-                    <img src="images/background.png"
-                         alt="Replace with graduation photo">
-                    <span>Graduation Ceremony</span>
-                </button>
-            </article>
-
-            <article class="gallery-item" data-category="community">
-                <button class="gallery-open"
-                        data-image="images/background.png"
-                        data-caption="Community Outreach Activities">
-                    <img src="images/background.png"
-                         alt="Replace with CMO activity photo">
-                    <span>CMO Activities</span>
-                </button>
-            </article>
-
-            <article class="gallery-item" data-category="training">
-                <button class="gallery-open"
-                        data-image="images/background.png"
-                        data-caption="Regular ROTC Instruction">
-                    <img src="images/background.png"
-                         alt="Replace with ROTC instruction photo">
-                    <span>Regular ROTC Instruction</span>
-                </button>
-            </article>
-
-            <article class="gallery-item" data-category="ceremony">
-                <button class="gallery-open"
-                        data-image="images/background.png"
-                        data-caption="Pinning of Ranks">
-                    <img src="images/background.png"
-                         alt="Replace with rank pinning photo">
-                    <span>Pinning of Ranks</span>
-                </button>
-            </article>
-
-            <article class="gallery-item" data-category="community">
-                <button class="gallery-open"
-                        data-image="images/background.png"
-                        data-caption="ROTC Community Activities">
-                    <img src="images/background.png"
-                         alt="Replace with community activity photo">
-                    <span>Community Activities</span>
-                </button>
-            </article>
-
-        </div>
-
-        <div class="facebook-gallery">
-            <h2>More Photos and Videos</h2>
-            <p>Visit the official Facebook pages of the
-               respective ROTC units for more activity coverage.</p>
-            <a href="#" class="btn facebook-link">
-                Visit Facebook Page
-            </a>
-        </div>
-
-    </section>
-
-</main>
-
-<!-- IMAGE LIGHTBOX -->
-<div class="lightbox" id="lightbox"
-     role="dialog" aria-modal="true"
-     aria-label="Gallery image" hidden>
-
-    <button class="lightbox-close" aria-label="Close image">×</button>
-
-    <img id="lightboxImage" src="" alt="Selected gallery image">
-
-    <p id="lightboxCaption"></p>
-</div>
-
-<footer>
-    <h3>10RCDG</h3>
-    <p>10th Regional Community Defense Group</p>
-    <p>© 2026 10RCDG. All Rights Reserved.</p>
-</footer>
-
-<script src="javascript.js"></script>
+  </main>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded gallery image" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close image viewer">×</button>
+    <img id="lightboxImage" src="" alt=""><p id="lightboxCaption"></p>
+  </div>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><strong>NBSC ROTC UNIT</strong><p>Northern Bukidnon State College</p></div><p class="footer-motto">“Serve. Lead. Inspire.”</p><div class="footer-links"><a href="aboutUs.html">About</a><a href="news.html">News</a><a href="contact.html">Contact</a></div></div><div class="footer-bottom"><p>© <span class="current-year">2026</span> NBSC ROTC Unit. Student website project.</p></div></footer>
 </body>
 </html>

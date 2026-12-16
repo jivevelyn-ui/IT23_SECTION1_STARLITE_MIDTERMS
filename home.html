@@ -1,151 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>10RCDG | Home</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NBSC ROTC Unit — news, activities, announcements, and gallery of the Northern Bukidnon State College ROTC Unit.">
+  <title>Home | NBSC ROTC Unit</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="javascript.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="home.html">
+        <img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit logo">
+        <span><strong>NBSC ROTC UNIT</strong><small>Northern Bukidnon State College</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+      <ul class="nav-links" id="primary-nav">
+        <li><a class="active" aria-current="page" href="home.html">Home</a></li>
+        <li><a href="aboutUs.html">About Us</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button>
+    </nav>
+  </header>
 
-    <!-- HEADER -->
-    <header>
-        <nav class="navbar">
+  <main id="main">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">NORTHERN BUKIDNON STATE COLLEGE</p>
+        <h1>DISCIPLINE. SERVICE.<br><span>LEADERSHIP.</span></h1>
+        <p class="hero-copy">Building a nation of responsible and empowered youth through leadership, service, and civic responsibility.</p>
+        <a class="btn btn-primary" href="activities.html">Explore Our Activities <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
 
-            <div class="logo">
-                <img src="images/10rcdglogo.png" alt="10RCDG Logo">
+    <section class="section container">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow">WHAT'S HAPPENING</p><h2>Featured Activities</h2><p>Highlights from the NBSC ROTC Unit.</p></div>
+        <a class="text-link" href="activities.html">View all activities →</a>
+      </div>
+      <div class="card-grid three">
+        <article class="feature-card">
+          <img src="images/background.png" alt="NBSC ROTC cadets participating in a unit activity" loading="lazy">
+          <div class="card-body"><span class="tag">TRAINING</span><h3>ROTC Instruction</h3><p>Activities that support cadet learning, discipline, teamwork, and leadership.</p><a class="text-link" href="activities.html">Learn more →</a></div>
+        </article>
+        <article class="feature-card">
+          <img src="images/background.png" alt="NBSC ROTC cadets during a formal college activity" loading="lazy">
+          <div class="card-body"><span class="tag">CEREMONY</span><h3>Unit Ceremonies</h3><p>Recognizing participation, commitment, and the accomplishments of cadets.</p><a class="text-link" href="gallery.html">View gallery →</a></div>
+        </article>
+        <article class="feature-card">
+          <img src="images/background.png" alt="Students taking part in a community activity" loading="lazy">
+          <div class="card-body"><span class="tag">COMMUNITY</span><h3>Community Involvement</h3><p>Encouraging civic awareness and meaningful participation in the community.</p><a class="text-link" href="news.html">Read updates →</a></div>
+        </article>
+      </div>
+    </section>
 
-                <div>
-                    <h2>10RCDG</h2>
-                    <p>10th Regional Community Defense Group</p>
-                </div>
-            </div>
+    <section class="highlight-band">
+      <div class="container highlight-inner">
+        <div><p class="eyebrow">OUR UNIT</p><h2>Serve. Lead. Inspire.</h2><p>Discover the people, programs, and activities of the NBSC ROTC Unit.</p></div>
+        <a class="btn btn-light" href="aboutUs.html">Get to Know Us</a>
+      </div>
+    </section>
 
-            <ul class="nav-links">
-                <button class="menu-toggle"
-                   aria-label="Toggle navigation"
-                   aria-expanded="false">☰</button>
-                <li><a href="home.html" class="active">Home</a></li>
-                <li><a href="news.html">News</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="aboutUs.html">About Us</a></li>
-                <li><a href="contactUs.html">Contact</a></li>
-            </ul>
+    <section class="section container">
+      <div class="section-heading"><p class="eyebrow">STAY CONNECTED</p><h2>Explore the Website</h2><p>Find information about our unit and its activities.</p></div>
+      <div class="quick-links">
+        <a href="aboutUs.html"><span aria-hidden="true">▤</span><strong>About Us</strong><small>Learn about the unit</small></a>
+        <a href="activities.html"><span aria-hidden="true">▦</span><strong>Activities</strong><small>Explore our programs</small></a>
+        <a href="gallery.html"><span aria-hidden="true">▧</span><strong>Gallery</strong><small>View activity photos</small></a>
+        <a href="contact.html"><span aria-hidden="true">✉</span><strong>Contact</strong><small>Send an inquiry</small></a>
+      </div>
+    </section>
+  </main>
 
-        </nav>
-    </header>
-
-
-    <!-- HERO SECTION -->
-    <main>
-
-        <section class="hero">
-
-            <div class="hero-content">
-
-                <h1>
-                    10TH REGIONAL<br>
-                    COMMUNITY DEFENSE GROUP
-                </h1>
-
-                <p>
-                    Showcasing the events, achievements,
-                    and activities of ROTC Units across Region 10.
-                </p>
-
-                <a href="#events" class="btn">
-                    Explore Events
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- EVENTS -->
-        <section id="events">
-
-            <div class="section-title">
-                <h2>Events and Happenings</h2>
-                <p>Discover the latest activities of our ROTC Units.</p>
-            </div>
-
-            <div class="event-container">
-
-                <article class="event-card">
-                    <img src="images/event-1.jpg" alt="ROTC activity">
-                    <div class="event-info">
-                        <h3>RAATI</h3>
-                        <p>Reserve Officers' Training Corps Annual Administrative and Tactical Inspection.</p>
-                    </div>
-                </article>
-
-                <article class="event-card">
-                    <img src="images/event-2.jpg" alt="ROTC graduation">
-                    <div class="event-info">
-                        <h3>Graduation Ceremony</h3>
-                        <p>Celebrating the accomplishments of ROTC cadets.</p>
-                    </div>
-                </article>
-
-                <article class="event-card">
-                    <img src="images/event-3.jpg" alt="ROTC training">
-                    <div class="event-info">
-                        <h3>ROTC Training</h3>
-                        <p>Showcasing training activities and cadet development.</p>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- COMMUNITY DEFENSE CENTERS -->
-        <section>
-
-            <div class="section-title">
-                <h2>Our Community Defense Centers</h2>
-                <p>Serving ROTC Units throughout Region 10.</p>
-            </div>
-
-            <div class="cdc-container">
-
-                <article class="cdc-card">
-                    <h3>1001st CDC</h3>
-                </article>
-
-                <article class="cdc-card">
-                    <h3>1002nd CDC</h3>
-                </article>
-
-                <article class="cdc-card">
-                    <h3>1003rd CDC</h3>
-                </article>
-
-                <article class="cdc-card">
-                    <h3>1004th CDC</h3>
-                </article>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer>
-        <h3>10RCDG</h3>
-        <p>10th Regional Community Defense Group</p>
-        <p>© 2026 10RCDG. All Rights Reserved.</p>
-    </footer>
-
-    <script src="javascript.js"></script>
-
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><strong>NBSC ROTC UNIT</strong><p>Northern Bukidnon State College</p></div>
+      <p class="footer-motto">“Serve. Lead. Inspire.”</p>
+      <div class="footer-links"><a href="aboutUs.html">About</a><a href="news.html">News</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="footer-bottom"><p>© <span class="current-year">2026</span> NBSC ROTC Unit. Student website project.</p></div>
+  </footer>
 </body>
 </html>

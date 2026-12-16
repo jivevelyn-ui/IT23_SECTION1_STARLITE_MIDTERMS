@@ -1,161 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>News and Updates | 10RCDG</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="News and announcements from the NBSC ROTC Unit.">
+  <title>News | NBSC ROTC Unit</title><link rel="stylesheet" href="style.css"><script src="javascript.js" defer></script>
 </head>
 <body>
- 
-<header>
-    <nav class="navbar">
-        <div class="logo">
-            <img src="images/10rcdglogo.png" alt="10RCDG Logo">
-            <div>
-                <h2>10RCDG</h2>
-                <p>10th Regional Community Defense Group</p>
-            </div>
-        </div>
-
-        <button class="menu-toggle" aria-label="Toggle navigation"
-                aria-expanded="false">☰</button>
-
-        <ul class="nav-links">
-            <li><a href="home.html">Home</a></li>
-            <li><a href="news.html" class="active">News</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="aboutUs.html">About Us</a></li>
-            <li><a href="contactUs.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-
-<main>
-
-    <section class="page-hero">
-        <div>
-            <p class="eyebrow">LATEST INFORMATION</p>
-            <h1>NEWS & ANNOUNCEMENTS</h1>
-            <p>Stay informed about the latest ROTC activities
-               and updates across Region 10.</p>
-        </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="home.html"><img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit logo"><span><strong>NBSC ROTC UNIT</strong><small>Northern Bukidnon State College</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+    <ul class="nav-links" id="primary-nav"><li><a href="home.html">Home</a></li><li><a href="aboutUs.html">About Us</a></li><li><a href="activities.html">Activities</a></li><li><a class="active" aria-current="page" href="news.html">News</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button>
+  </nav></header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><p class="eyebrow">LATEST INFORMATION</p><h1>NEWS & ANNOUNCEMENTS</h1><p>Updates and announcements concerning the NBSC ROTC Unit.</p></div></section>
+    <section class="section container">
+      <div class="section-heading"><p class="eyebrow">UNIT UPDATES</p><h2>News and Updates</h2><p>Search the announcements displayed on this page.</p></div>
+      <div class="news-controls">
+        <label class="sr-only" for="newsSearch">Search news</label><input type="search" id="newsSearch" placeholder="Search by title or keyword...">
+        <label class="sr-only" for="newsFilter">Filter by category</label><select id="newsFilter"><option value="all">All categories</option><option value="announcement">Announcements</option><option value="training">Training</option><option value="event">Events</option><option value="community">Community</option></select>
+      </div>
+      <div class="card-grid two" id="newsGrid">
+        <article class="news-card" data-category="announcement"><img src="images/background.png" alt="NBSC ROTC Unit announcement placeholder" loading="lazy"><div class="card-body"><span class="tag">ANNOUNCEMENT</span><h3>Unit Announcements</h3><p class="news-meta">Date: Add confirmed publication date</p><p>Post verified announcements and important reminders for NBSC ROTC cadets here.</p></div></article>
+        <article class="news-card" data-category="training"><img src="images/background.png" alt="NBSC ROTC training activity" loading="lazy"><div class="card-body"><span class="tag">TRAINING</span><h3>Training Updates</h3><p class="news-meta">Date: Add confirmed publication date</p><p>Share confirmed information about scheduled or completed ROTC instruction.</p></div></article>
+        <article class="news-card" data-category="event"><img src="images/background.png" alt="NBSC ROTC event" loading="lazy"><div class="card-body"><span class="tag">EVENT</span><h3>Unit Events</h3><p class="news-meta">Date: Add confirmed publication date</p><p>Publish a short report about a verified event involving the NBSC ROTC Unit.</p></div></article>
+        <article class="news-card" data-category="community"><img src="images/background.png" alt="Community activity" loading="lazy"><div class="card-body"><span class="tag">COMMUNITY</span><h3>Community Activities</h3><p class="news-meta">Date: Add confirmed publication date</p><p>Feature verified community involvement and outreach activities.</p></div></article>
+      </div>
+      <p id="noNews" class="empty-message" hidden>No matching news found. Try another search or category.</p>
+      <p class="notice">These are content placeholders. Replace them with actual NBSC ROTC news, verified dates, and working source links before publishing.</p>
     </section>
-
-    <section class="news-section">
-
-        <div class="section-title">
-            <h2>Latest News and Updates</h2>
-            <p>Updates from the respective ROTC units and schools.</p>
-        </div>
-
-        <div class="news-controls">
-
-            <input type="search" id="newsSearch"
-                   placeholder="Search news or school..."
-                   aria-label="Search news">
-
-            <select id="newsFilter" aria-label="Filter by CDC">
-                <option value="all">All CDCs</option>
-                <option value="1001">1001st CDC</option>
-                <option value="1002">1002nd CDC</option>
-                <option value="1003">1003rd CDC</option>
-                <option value="1004">1004th CDC</option>
-            </select>
-
-        </div>
-
-        <div class="news-grid" id="newsGrid">
-
-            <article class="news-card" data-cdc="1001">
-                <img src="images/background.png"
-                     alt="Replace with official ROTC activity photo">
-
-                <div class="news-info">
-                    <span class="news-category">ACTIVITY UPDATE</span>
-                    <h3>ROTC Unit Activity</h3>
-                    <p class="news-meta">1001st CDC | Date to be added</p>
-                    <p>
-                        Add the official announcement and
-                        activity details from the participating
-                        ROTC unit.
-                    </p>
-                    <a href="#" class="btn facebook-link">
-                        View Facebook Post
-                    </a>
-                </div>
-            </article>
-
-            <article class="news-card" data-cdc="1002">
-                <img src="images/background.png"
-                     alt="Replace with official school event photo">
-
-                <div class="news-info">
-                    <span class="news-category">ANNOUNCEMENT</span>
-                    <h3>School ROTC Announcement</h3>
-                    <p class="news-meta">1002nd CDC | Date to be added</p>
-                    <p>
-                        Add the latest news, announcement,
-                        or activity report from the school.
-                    </p>
-                    <a href="#" class="btn facebook-link">
-                        View Facebook Post
-                    </a>
-                </div>
-            </article>
-
-            <article class="news-card" data-cdc="1003">
-                <img src="images/1003rcdglogo.png"
-                     alt="Replace with official ROTC training photo">
-
-                <div class="news-info">
-                    <span class="news-category">TRAINING</span>
-                    <h3>Regular ROTC Instruction</h3>
-                    <p class="news-meta">1003rd CDC | Date to be added</p>
-                    <p>
-                        Add details about the training activity
-                        and the participating ROTC unit.
-                    </p>
-                    <a href="#" class="btn facebook-link">
-                        View Facebook Post
-                    </a>
-                </div>
-            </article>
-
-            <article class="news-card" data-cdc="1004">
-                <img src="images/background.png"
-                     alt="Replace with official ROTC event photo">
-
-                <div class="news-info">
-                    <span class="news-category">EVENT</span>
-                    <h3>ROTC Special Activity</h3>
-                    <p class="news-meta">1004th CDC | Date to be added</p>
-                    <p>
-                        Add information about the event and
-                        its participating school.
-                    </p>
-                    <a href="#" class="btn facebook-link">
-                        View Facebook Post
-                    </a>
-                </div>
-            </article>
-
-        </div>
-
-        <p id="noNews" class="empty-message" hidden>
-            No matching news found.
-        </p>
-
-    </section>
-
-</main>
-
-<footer>
-    <h3>10RCDG</h3>
-    <p>10th Regional Community Defense Group</p>
-    <p>© 2026 10RCDG. All Rights Reserved.</p>
-</footer>
-
-<script src="javascript.js"></script>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><strong>NBSC ROTC UNIT</strong><p>Northern Bukidnon State College</p></div><p class="footer-motto">“Serve. Lead. Inspire.”</p><div class="footer-links"><a href="home.html">Home</a><a href="activities.html">Activities</a><a href="contact.html">Contact</a></div></div><div class="footer-bottom"><p>© <span class="current-year">2026</span> NBSC ROTC Unit. Student website project.</p></div></footer>
 </body>
 </html>

@@ -1,155 +1,40 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | 10RCDG</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the NBSC ROTC Unit website team.">
+  <title>Contact | NBSC ROTC Unit</title><link rel="stylesheet" href="style.css"><script src="javascript.js" defer></script>
 </head>
 <body>
-
-<header>
-    <nav class="navbar">
-        <div class="logo">
-            <img src="images/10rcdglogo.png" alt="10RCDG Logo">
-            <div>
-                <h2>10RCDG</h2>
-                <p>10th Regional Community Defense Group</p>
-            </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="home.html"><img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit logo"><span><strong>NBSC ROTC UNIT</strong><small>Northern Bukidnon State College</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+    <ul class="nav-links" id="primary-nav"><li><a href="home.html">Home</a></li><li><a href="aboutUs.html">About Us</a></li><li><a href="activities.html">Activities</a></li><li><a href="news.html">News</a></li><li><a href="gallery.html">Gallery</a></li><li><a class="active" aria-current="page" href="contact.html">Contact</a></li></ul>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button>
+  </nav></header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><p class="eyebrow">GET IN TOUCH</p><h1>CONTACT US</h1><p>Send a website-related inquiry or feedback to the project team.</p></div></section>
+    <section class="section container">
+      <div class="contact-layout">
+        <div class="contact-intro"><p class="eyebrow">NBSC ROTC UNIT</p><h2>We welcome your feedback.</h2><p>Use the form to send a comment or question about this website. For official ROTC matters, please contact the college or authorized ROTC personnel through their verified communication channels.</p>
+          <div class="contact-detail"><strong>Institution</strong><span>Northern Bukidnon State College</span></div>
+          <div class="contact-detail"><strong>Website</strong><span>NBSC ROTC Unit student project</span></div>
+          <div class="contact-detail"><strong>Location</strong><span>Manolo Fortich, Bukidnon, Philippines</span></div>
         </div>
-
-        <button class="menu-toggle" aria-label="Toggle navigation"
-                aria-expanded="false">☰</button>
-
-        <ul class="nav-links">
-            <li><a href="home.html">Home</a></li>
-            <li><a href="news.html">News</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="aboutUs.html">About Us</a></li>
-            <li><a href="contactUs.html" class="active">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-
-<main>
-
-    <section class="page-hero">
-        <div>
-            <p class="eyebrow">GET IN TOUCH</p>
-            <h1>CONTACT US</h1>
-            <p>Connect with 10RCDG and its Community Defense Centers.</p>
-        </div>
-    </section>
-
-    <section class="contact-section">
-
-        <div class="section-title">
-            <h2>Official Contact Directory</h2>
-            <p>Contact information for the organization and its CDCs.</p>
-        </div>
-
-        <div class="contact-grid">
-
-            <article class="contact-card">
-                <img src="images/10rcdglogo.png" alt="10RCDG Logo">
-                <h3>10RCDG Headquarters</h3>
-                <p><strong>Email:</strong> To be provided</p>
-                <p><strong>Phone:</strong> To be provided</p>
-                <p><strong>Address:</strong> To be provided</p>
-            </article>
-
-            <article class="contact-card">
-                <h3>1001st CDC</h3>
-                <p><strong>Email:</strong> To be provided</p>
-                <p><strong>Phone:</strong> To be provided</p>
-                <p><strong>Address:</strong> To be provided</p>
-            </article>
-
-            <article class="contact-card">
-                <h3>1002nd CDC</h3>
-                <p><strong>Email:</strong> To be provided</p>
-                <p><strong>Phone:</strong> To be provided</p>
-                <p><strong>Address:</strong> To be provided</p>
-            </article>
-
-            <article class="contact-card">
-                <img src="images/1003rdcdclogo.png" alt="1003rd CDC Logo">
-                <h3>1003rd CDC</h3>
-                <p><strong>Email:</strong> To be provided</p>
-                <p><strong>Phone:</strong> To be provided</p>
-                <p><strong>Address:</strong> To be provided</p>
-            </article>
-
-            <article class="contact-card">
-                <h3>1004th CDC</h3>
-                <p><strong>Email:</strong> To be provided</p>
-                <p><strong>Phone:</strong> To be provided</p>
-                <p><strong>Address:</strong> To be provided</p>
-            </article>
-
-            <article class="contact-card">
-                <h3>Website Administrator</h3>
-                <p><strong>Name:</strong> Website Administrator</p>
-                <p><strong>Email:</strong> To be provided</p>
-                <p><strong>Purpose:</strong> Website inquiries and feedback</p>
-            </article>
-
-        </div>
-
-    </section>
-
-    <section class="contact-form-section">
-
-        <div class="section-title">
-            <h2>Send Us a Message</h2>
-            <p>For inquiries and website-related concerns.</p>
-        </div>
-
-        <form id="contactForm" class="contact-form">
-
-            <label for="fullName">Full Name</label>
-            <input type="text" id="fullName"
-                   name="fullName" required
-                   placeholder="Enter your full name">
-
-            <label for="email">Email Address</label>
-            <input type="email" id="email"
-                   name="email" required
-                   placeholder="Enter your email address">
-
-            <label for="subject">Subject</label>
-            <input type="text" id="subject"
-                   name="subject" required
-                   placeholder="Enter your subject">
-
-            <label for="message">Message</label>
-            <textarea id="message" name="message"
-                      rows="5" required
-                      placeholder="Write your message"></textarea>
-
-            <button type="submit" class="btn">
-                Submit Message
-            </button>
-
-            <p id="formMessage" role="status" aria-live="polite"></p>
-
+        <form id="contactForm" class="contact-form" novalidate>
+          <h2>Send a Message</h2>
+          <div class="form-field"><label for="fullName">Full Name</label><input type="text" id="fullName" name="fullName" autocomplete="name" required minlength="2" placeholder="Enter your full name"><small class="field-error" id="nameError"></small></div>
+          <div class="form-field"><label for="email">Email Address</label><input type="email" id="email" name="email" autocomplete="email" required placeholder="name@example.com"><small class="field-error" id="emailError"></small></div>
+          <div class="form-field"><label for="subject">Subject</label><input type="text" id="subject" name="subject" required minlength="3" placeholder="Enter the subject"><small class="field-error" id="subjectError"></small></div>
+          <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Write your message"></textarea><small class="field-error" id="messageError"></small></div>
+          <button class="btn btn-primary" type="submit">Submit Message</button>
+          <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+          <p class="form-note">Demonstration form only. This static website does not send or store messages.</p>
         </form>
-
-        <p class="form-note">
-            Demonstration form only. Messages are not sent or stored.
-        </p>
-
+      </div>
     </section>
-
-</main>
-
-<footer>
-    <h3>10RCDG</h3>
-    <p>10th Regional Community Defense Group</p>
-    <p>© 2026 10RCDG. All Rights Reserved.</p>
-</footer>
-
-<script src="javascript.js"></script>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><strong>NBSC ROTC UNIT</strong><p>Northern Bukidnon State College</p></div><p class="footer-motto">“Serve. Lead. Inspire.”</p><div class="footer-links"><a href="home.html">Home</a><a href="aboutUs.html">About</a><a href="gallery.html">Gallery</a></div></div><div class="footer-bottom"><p>© <span class="current-year">2026</span> NBSC ROTC Unit. Student website project.</p></div></footer>
 </body>
 </html>
