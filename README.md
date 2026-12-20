@@ -39,3 +39,40 @@ Website Features
 - Contact information.
 
 SCREENSHOTS
+## Screenshots
+
+### 1. Landing Page
+
+![Landing Page](screenshots/landing.png)
+![Landing Page 2](screenshots/landing%20(2).png)
+
+### 2. Home Page
+
+![Home Page](screenshots/home.png)
+![Home Page 2](screenshots/home%20(2).png)
+![Home Page 3](screenshots/home%20(3).png)
+
+### 3. About Us Page
+
+![About Us](screenshots/about.png)
+![About Us 2](screenshots/about%20(2).png)
+![About Us 3](screenshots/about%20(3).png)
+![About Us 4](screenshots/about%20(4).png)
+![About Us 5](screenshots/about%20(5).png)
+
+### 4. News Page
+
+![News](screenshots/news.png)
+![News 2](screenshots/news%20(2).png)
+
+### 5. Gallery Page
+
+![Gallery](screenshots/gallery.png)
+![Gallery 2](screenshots/gallery%20(2).png)
+![Gallery 3](screenshots/gallery%20(3).png)
+
+### 6. Contact Page
+
+![Contact](screenshots/contact.png)
+![Contact 2](screenshots/contact%20(2).png)
+![Contact 3](screenshots/contact%20(3).png)
