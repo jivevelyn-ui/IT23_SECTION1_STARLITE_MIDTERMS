@@ -1,81 +1,173 @@
 # NBSC ROTC Unit Website
 
-A responsive, static, multi-page website project focused exclusively on the Northern Bukidnon State College ROTC Unit.
+A responsive, static, multi-page website developed to present the Northern Bukidnon State College Reserve Officers' Training Corps (NBSC ROTC) Unit. The website highlights the unit's background, leadership, activities, announcements, photo gallery, and contact information.
 
-## Project purpose
+## 1. Project Purpose
 
-The website presents information about the NBSC ROTC Unit through pages for Home, About Us, Activities, News, Gallery, and Contact. It is a front-end academic project and does not represent an official communication channel unless formally authorized.
+The purpose of this project is to create an informative, accessible, and responsive website for the NBSC ROTC Unit.
 
-## Sitemap
+It aims to:
+- Introduce the NBSC ROTC Unit and its background.
+- Present the unit's organizational structure and leadership.
+- Showcase ROTC activities, programs, and events.
+- Share news and announcements.
+- Display photographs of unit activities.
+- Provide contact information and an interactive location map.
 
-- `home.html` — introduction, featured activities, and quick links
-- `aboutUs.html` — unit background and website purpose
-- `activities.html` — activity and program portfolio
-- `news.html` — searchable and filterable news placeholders
-- `gallery.html` — filterable photo gallery with lightbox
-- `contact.html` — contact information and client-side validated form
+**Project Disclaimer:** This website is developed for academic purposes. It is not an official government or college communication channel unless formally authorized.
 
-## Technologies
+## 2. Sitemap
 
-- HTML5 semantic elements
-- CSS3, Flexbox, CSS Grid, and responsive media queries
-- Vanilla JavaScript
-- Browser `localStorage` for the optional theme preference
-- Git and GitHub for version control
-- GitHub Pages or another static hosting provider
+The website consists of six main pages:
 
-## Setup
+| Page | File | Description |
+|---|---|---|
+| Home | `home.html` | Introduces the NBSC ROTC Unit and highlights featured activities, updates, and quick links. |
+| About Us | `aboutUs.html` | Presents the unit's background, organizational structure, leadership, lineage, mission, and vision. |
+| Activities | `activities.html` | Showcases the unit's activities, programs, and training events. |
+| News | `news.html` | Displays news and announcements with search and category filtering features. |
+| Gallery | `gallery.html` | Features photographs of ROTC activities with category filters and an interactive lightbox. |
+| Contact | `contact.html` | Provides contact details, an interactive map, and a validated contact form demonstration. |
 
-1. Download or clone this repository.
-2. Keep the HTML, CSS, and JavaScript files in the project root.
-3. Put the image files inside the `images` folder.
-4. Open `home.html` in a browser, or use the VS Code Live Server extension.
-5. Before publishing, replace placeholder images and sample text with accurate information and images you are allowed to use.
+## 3. Technologies Used
 
-## Image files expected
+The project uses the following web technologies and tools:
 
-- `images/nbscrotcu_logo.png`
-- `images/background.png`
+### Front-End Development
+- **HTML5** – Provides the structure and semantic content of the website.
+- **CSS3** – Handles styling, colors, layouts, animations, and responsive design.
+- **JavaScript** – Adds interactive features and client-side functionality.
 
-The starter pages temporarily reuse `background.png` where event photographs would normally appear. Replace those repeated images with your actual NBSC ROTC photographs when ready. If you change a filename, update its path in the HTML.
+### Libraries and APIs
+- **Leaflet.js** – Displays the interactive map on the Contact page.
+- **OpenStreetMap** – Provides map tiles for location viewing.
+- **Browser localStorage** – Saves the user's theme preference.
 
-## JavaScript features
+### Development and Deployment Tools
+- **Visual Studio Code** – Used for writing and editing code.
+- **Git** – Used for version control.
+- **GitHub** – Used to store and manage the project repository.
+- **GitHub Pages / Vercel** – Used for static website deployment.
 
-1. Responsive mobile navigation toggle
-2. Light/dark theme switch with saved preference
-3. News text search and category filter
-4. Gallery category filter
-5. Gallery lightbox with Escape-key close and focus return
-6. Contact form validation and accessible feedback
-7. Automatic current year in the footer
+## 4. Website Features
 
-The contact form is a demonstration only. It does not send or store messages because this is a static front-end project.
+- Responsive navigation menu.
+- Light and dark theme switch.
+- Searchable and filterable news section.
+- Filterable photo gallery.
+- Interactive image lightbox.
+- Keyboard support for the gallery lightbox.
+- Interactive Leaflet map with location markers.
+- Client-side contact form validation.
+- Automatic current year in the footer.
+- Responsive layouts for desktop, tablet, and mobile devices.
 
-## Accessibility and responsive design
+**Note:** The contact form is for demonstration only. It does not send or store submitted messages.
 
-- Each page has one main `h1`.
-- Pages use semantic header, nav, main, section, article, and footer elements where appropriate.
-- Images include alternative text.
-- Keyboard focus styles and a skip link are included.
-- Layout breakpoints are provided at 1024px, 800px, 600px, and 380px.
-- Check the contrast of any new text and colors before adding them.
+## 5. Website Screenshots
 
-## Before submission
+The following screenshots document the appearance and layout of each website page.
 
-- [ ] Replace all placeholder text with verified NBSC ROTC content.
-- [ ] Replace sample images with authorized, optimized photos.
-- [ ] Add real and working official social media links if available.
-- [ ] Test every navigation link on all six pages.
-- [ ] Test the mobile menu, theme switch, news filter, gallery filter/lightbox, and contact validation.
-- [ ] Test at mobile, tablet, and desktop widths.
-- [ ] Add screenshots of all six pages to this README or a `screenshots` folder.
-- [ ] Make at least 8 meaningful Git commits.
-- [ ] Publish the site and add the live URL below.
+Save your screenshots inside a folder named `screenshots` in the project root.
 
-## Live site
+### 5.1 Home Page
 
-Add your deployed website URL here.
+![Home Page](screenshots/home.png)
 
-## Repository
+*The landing page introduces the NBSC ROTC Unit and provides navigation to the website's main sections.*
 
-Add your public GitHub repository URL here.
+### 5.2 About Us Page
+
+![About Us Page](screenshots/about.png)
+
+*Presents the unit's background, organizational structure, leadership, mission, and vision.*
+
+### 5.3 Activities Page
+
+![Activities Page](screenshots/activities.png)
+
+*Showcases the activities, programs, and training events of the NBSC ROTC Unit.*
+
+### 5.4 News Page
+
+![News Page](screenshots/news.png)
+
+*Displays unit announcements and updates with search and category filtering.*
+
+### 5.5 Gallery Page
+
+![Gallery Page](screenshots/gallery.png)
+
+*Displays photographs of ROTC activities with category filters and an image lightbox.*
+
+### 5.6 Contact Page
+
+![Contact Page](screenshots/contact.png)
+
+*Provides contact information, an interactive location map, and a contact form demonstration.*
+
+## 6. Project Folder Structure
+
+NBSC-ROTC-UNIT/
+│
+├── home.html
+├── aboutUs.html
+├── activities.html
+├── news.html
+├── gallery.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── javascript.js
+│
+├── images/
+│   ├── nbscrotcu_logo.png
+│   ├── background.png
+│   └── other activity photographs
+│
+├── screenshots/
+│   ├── home.png
+│   ├── about.png
+│   ├── activities.png
+│   ├── news.png
+│   ├── gallery.png
+│   └── contact.png
+│
+└── README.md
+```
+
+*Note: Adjust the folder structure above if your actual CSS and JavaScript files are stored in the project root.*
+
+## 7. Responsive Design and Accessibility
+
+The website is designed to work on desktop computers, tablets, and mobile devices.
+
+Accessibility considerations include:
+- Semantic HTML elements.
+- Alternative text for images.
+- Keyboard-accessible navigation and controls.
+- Visible focus indicators.
+- Skip navigation link.
+- Responsive layouts and readable text.
+- Proper color contrast between text and backgrounds.
+
+## 8. Installation and Setup
+
+1. Clone or download the project repository.
+2. Open the project folder in Visual Studio Code.
+3. Check that all HTML, CSS, JavaScript, and image files are in their correct folders.
+4. Open `home.html` using a browser or the VS Code Live Server extension.
+5. Test the website's navigation and interactive features.
+
+## 9. Repository and Deployment
+
+**GitHub Repository:** Add your repository URL here.
+https://github.com/jivevelyn-ui/IT23_SECTION1_STARLITE_MIDTERMS.git
+**Live Website:** Add your deployed website URL here.
+
+---
+
+**Developed as an academic project for Web Systems and Technologies.**
