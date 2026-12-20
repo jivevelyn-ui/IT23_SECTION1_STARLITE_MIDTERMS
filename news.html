@@ -1,36 +1,413 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="News and announcements from the NBSC ROTC Unit.">
-  <title>News | NBSC ROTC Unit</title><link rel="stylesheet" href="style.css"><script src="javascript.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="NBSC ROTC Unit news, activities, announcements, and updates.">
+
+    <title>News and Updates | NBSC ROTC Unit</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
-    <a class="brand" href="home.html"><img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit logo"><span><strong>NBSC ROTC UNIT</strong><small>Northern Bukidnon State College</small></span></a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
-    <ul class="nav-links" id="primary-nav"><li><a href="home.html">Home</a></li><li><a href="aboutUs.html">About Us</a></li><li><a href="activities.html">Activities</a></li><li><a class="active" aria-current="page" href="news.html">News</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
-    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button>
-  </nav></header>
-  <main id="main">
-    <section class="page-hero"><div class="container"><p class="eyebrow">LATEST INFORMATION</p><h1>NEWS & ANNOUNCEMENTS</h1><p>Updates and announcements concerning the NBSC ROTC Unit.</p></div></section>
-    <section class="section container">
-      <div class="section-heading"><p class="eyebrow">UNIT UPDATES</p><h2>News and Updates</h2><p>Search the announcements displayed on this page.</p></div>
-      <div class="news-controls">
-        <label class="sr-only" for="newsSearch">Search news</label><input type="search" id="newsSearch" placeholder="Search by title or keyword...">
-        <label class="sr-only" for="newsFilter">Filter by category</label><select id="newsFilter"><option value="all">All categories</option><option value="announcement">Announcements</option><option value="training">Training</option><option value="event">Events</option><option value="community">Community</option></select>
-      </div>
-      <div class="card-grid two" id="newsGrid">
-        <article class="news-card" data-category="announcement"><img src="images/background.png" alt="NBSC ROTC Unit announcement placeholder" loading="lazy"><div class="card-body"><span class="tag">ANNOUNCEMENT</span><h3>Unit Announcements</h3><p class="news-meta">Date: Add confirmed publication date</p><p>Post verified announcements and important reminders for NBSC ROTC cadets here.</p></div></article>
-        <article class="news-card" data-category="training"><img src="images/background.png" alt="NBSC ROTC training activity" loading="lazy"><div class="card-body"><span class="tag">TRAINING</span><h3>Training Updates</h3><p class="news-meta">Date: Add confirmed publication date</p><p>Share confirmed information about scheduled or completed ROTC instruction.</p></div></article>
-        <article class="news-card" data-category="event"><img src="images/background.png" alt="NBSC ROTC event" loading="lazy"><div class="card-body"><span class="tag">EVENT</span><h3>Unit Events</h3><p class="news-meta">Date: Add confirmed publication date</p><p>Publish a short report about a verified event involving the NBSC ROTC Unit.</p></div></article>
-        <article class="news-card" data-category="community"><img src="images/background.png" alt="Community activity" loading="lazy"><div class="card-body"><span class="tag">COMMUNITY</span><h3>Community Activities</h3><p class="news-meta">Date: Add confirmed publication date</p><p>Feature verified community involvement and outreach activities.</p></div></article>
-      </div>
-      <p id="noNews" class="empty-message" hidden>No matching news found. Try another search or category.</p>
-      <p class="notice">These are content placeholders. Replace them with actual NBSC ROTC news, verified dates, and working source links before publishing.</p>
+
+<body class="news-page">
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ==========================================
+         HEADER AND NAVIGATION
+    =========================================== -->
+
+    <header class="site-header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <!-- BRAND -->
+            <a class="brand" href="home.html">
+
+                <img
+                    src="images/nbscrotcu_logo.png"
+                    alt="NBSC ROTC Unit logo"
+                >
+
+                <span>
+                    <strong>NBSC ROTC UNIT</strong>
+                    <small>Northern Bukidnon State College</small>
+                </span>
+
+            </a>
+
+
+            <!-- MOBILE MENU BUTTON -->
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="primary-nav">
+
+                ☰
+
+            </button>
+
+
+            <!-- NAVIGATION LINKS -->
+            <ul class="nav-links" id="primary-nav">
+
+                <li>
+                    <a href="home.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="aboutUs.html">About Us</a>
+                </li>
+
+                <li>
+                    <a href="news.html"
+                       class="active"
+                       aria-current="page">
+                        News
+                    </a>
+                </li>
+
+                <li>
+                    <a href="gallery.html">Gallery</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+
+            <!-- THEME TOGGLE -->
+            <button
+                class="theme-toggle"
+                type="button"
+                aria-label="Switch to dark theme"
+                title="Toggle color theme">
+
+                ◐
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==========================================
+         PAGE HERO
+    =========================================== -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <p class="eyebrow">NORTHERN BUKIDNON STATE COLLEGE</p>
+
+            <h1>News and Updates</h1>
+
+            <p>
+                Stay informed about the latest activities,
+                announcements, and events of the NBSC ROTC Unit.
+            </p>
+
+        </div>
+
     </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><strong>NBSC ROTC UNIT</strong><p>Northern Bukidnon State College</p></div><p class="footer-motto">“Serve. Lead. Inspire.”</p><div class="footer-links"><a href="home.html">Home</a><a href="activities.html">Activities</a><a href="contact.html">Contact</a></div></div><div class="footer-bottom"><p>© <span class="current-year">2026</span> NBSC ROTC Unit. Student website project.</p></div></footer>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+
+    <main id="main">
+
+        <section class="section container">
+
+            <!-- SECTION INTRODUCTION -->
+            <div class="section-heading">
+
+                <p class="eyebrow">UNIT UPDATES</p>
+
+                <h2>Latest News and Activities</h2>
+
+                <p>
+                    Explore the recent activities, training sessions,
+                    community involvement, and special events
+                    of the NBSC ROTC Unit.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH AND CATEGORY FILTER -->
+            <div class="news-controls">
+
+                <label class="sr-only" for="newsSearch">
+                    Search news
+                </label>
+
+                <input
+                    type="search"
+                    id="newsSearch"
+                    placeholder="Search by title or keyword..."
+                >
+
+                <label class="sr-only" for="newsFilter">
+                    Filter by category
+                </label>
+
+                <select id="newsFilter">
+
+                    <option value="all">All categories</option>
+                    <option value="training">Training</option>
+                    <option value="community">Community</option>
+                    <option value="evaluation">Evaluation</option>
+                    <option value="event">Events</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- FACEBOOK NEWS POSTS -->
+            <div class="home-updates-layout news-layout">
+
+                <div class="facebook-updates">
+
+                    <h3 class="updates-title">
+                        Latest Facebook Posts
+                    </h3>
+
+
+                    <!-- POST 1: REGULAR FRIDAY INSTRUCTION -->
+                    <article class="facebook-card"
+                             data-category="training">
+
+                        <img
+                            src="images/regular_friday instruction.jpg"
+                            alt="NBSC ROTC Regular Friday Instruction"
+                            loading="lazy"
+                        >
+
+                        <div class="facebook-card-content">
+
+                            <span class="post-category">
+                                TRAINING
+                            </span>
+
+                            <h3>Regular Friday Instruction</h3>
+
+                            <p>
+                                Highlights from the regular Friday
+                                instruction of the NBSC ROTC Unit.
+                            </p>
+
+                            <a
+                                href="https://www.facebook.com/share/p/1Y7S4drgu3/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View Facebook Post →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- POST 2: COMMUNITY SERVICE -->
+                    <article class="facebook-card"
+                             data-category="community">
+
+                        <img
+                            src="images/community_service_photo.jpg"
+                            alt="NBSC ROTC Community Service"
+                            loading="lazy"
+                        >
+
+                        <div class="facebook-card-content">
+
+                            <span class="post-category">
+                                COMMUNITY SERVICE
+                            </span>
+
+                            <h3>Community Service</h3>
+
+                            <p>
+                                Documenting the unit's participation
+                                in community service activities.
+                            </p>
+
+                            <a
+                                href="https://www.facebook.com/share/p/1AG2hoWf6M/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View Facebook Post →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- POST 3: EVALUATION -->
+                    <article class="facebook-card"
+                             data-category="evaluation">
+
+                        <img
+                            src="images/evaluation_photo.jpg"
+                            alt="NBSC ROTC Unit Evaluation"
+                            loading="lazy"
+                        >
+
+                        <div class="facebook-card-content">
+
+                            <span class="post-category">
+                                EVALUATION
+                            </span>
+
+                            <h3>ROTC Unit Evaluation</h3>
+
+                            <p>
+                                Highlights from the evaluation activities
+                                of the NBSC ROTC Unit.
+                            </p>
+
+                            <a
+                                href="https://www.facebook.com/share/p/1AMQiD5vh7/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View Facebook Post →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- POST 4: ITE PINNING CEREMONY -->
+                    <article class="facebook-card"
+                             data-category="event">
+
+                        <img
+                            src="images/pinning_ceremony.jpg"
+                            alt="NBSC ROTC Color Officers and Honor Guards"
+                            loading="lazy"
+                        >
+
+                        <div class="facebook-card-content">
+
+                            <span class="post-category">
+                                PINNING CEREMONY
+                            </span>
+
+                            <h3>ITE Pinning Ceremony</h3>
+
+                            <p>
+                                The NBSC ROTC Unit participated as Color
+                                Officers and Honor Guards during the
+                                ITE Pinning Ceremony.
+                            </p>
+
+                            <a
+                                href="https://www.facebook.com/share/p/1JXnxmu6WR/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View Facebook Post →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- NO RESULTS MESSAGE -->
+            <p id="noNews"
+               class="empty-message"
+               hidden>
+
+                No matching news found.
+                Try another search or category.
+
+            </p>
+
+        </section>
+
+    </main>
+
+               <!-- PROJECT DISCLAIMER -->
+        <section class="section container">
+
+            <p class="notice">
+
+                <strong>Project note:</strong>
+
+                This is an academic front-end website project.
+                It is not an official government or college
+                communication channel unless formally authorized.
+
+            </p>
+
+        </section>
+
+
+   <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+
+            <!-- FOOTER BRAND -->
+            <div class="footer-brand">
+
+                <strong>NBSC ROTC UNIT</strong>
+
+                <p>Northern Bukidnon State College</p>
+
+            </div>
+
+
+            <!-- MOTTO -->
+            <p class="footer-motto">
+                “HONOR. DUTY. PATRIOTISM.”
+            </p>
+
+
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span class="current-year">2026</span>
+                NBSC ROTC Unit. Student website project.
+            </p>
+
+        </div>
+
+    </footer>
+
 </body>
 </html>

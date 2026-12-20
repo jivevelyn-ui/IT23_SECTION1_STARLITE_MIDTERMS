@@ -1,40 +1,422 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contact the NBSC ROTC Unit website team.">
-  <title>Contact | NBSC ROTC Unit</title><link rel="stylesheet" href="style.css"><script src="javascript.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Contact the Northern Bukidnon State College ROTC Unit and find its location.">
+
+    <title>Contact | NBSC ROTC Unit</title>
+
+    <!-- LEAFLET CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- WEBSITE CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- WEBSITE JAVASCRIPT -->
+    <script src="javascript.js" defer></script>
 </head>
+
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
-    <a class="brand" href="home.html"><img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit logo"><span><strong>NBSC ROTC UNIT</strong><small>Northern Bukidnon State College</small></span></a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
-    <ul class="nav-links" id="primary-nav"><li><a href="home.html">Home</a></li><li><a href="aboutUs.html">About Us</a></li><li><a href="activities.html">Activities</a></li><li><a href="news.html">News</a></li><li><a href="gallery.html">Gallery</a></li><li><a class="active" aria-current="page" href="contact.html">Contact</a></li></ul>
-    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button>
-  </nav></header>
-  <main id="main">
-    <section class="page-hero"><div class="container"><p class="eyebrow">GET IN TOUCH</p><h1>CONTACT US</h1><p>Send a website-related inquiry or feedback to the project team.</p></div></section>
-    <section class="section container">
-      <div class="contact-layout">
-        <div class="contact-intro"><p class="eyebrow">NBSC ROTC UNIT</p><h2>We welcome your feedback.</h2><p>Use the form to send a comment or question about this website. For official ROTC matters, please contact the college or authorized ROTC personnel through their verified communication channels.</p>
-          <div class="contact-detail"><strong>Institution</strong><span>Northern Bukidnon State College</span></div>
-          <div class="contact-detail"><strong>Website</strong><span>NBSC ROTC Unit student project</span></div>
-          <div class="contact-detail"><strong>Location</strong><span>Manolo Fortich, Bukidnon, Philippines</span></div>
+
+    <!-- SKIP LINK -->
+    <a class="skip-link" href="#main">
+        Skip to main content
+    </a>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a class="brand" href="home.html">
+
+                <img src="images/nbscrotcu_logo.png"
+                    alt="NBSC ROTC Unit logo">
+
+                <span>
+                    <strong>NBSC ROTC UNIT</strong>
+                    <small>Northern Bukidnon State College</small>
+                </span>
+
+            </a>
+
+            <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="primary-nav">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="primary-nav">
+
+                <li><a href="home.html">Home</a></li>
+
+                <li><a href="aboutUs.html">About Us</a></li>
+
+                <li><a href="news.html">News</a></li>
+
+                <li><a href="gallery.html">Gallery</a></li>
+
+                <li>
+                    <a class="active"
+                        aria-current="page"
+                        href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <button class="theme-toggle"
+                type="button"
+                aria-label="Switch to dark theme"
+                title="Toggle color theme">
+                ◐
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main id="main">
+
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+
+            <div class="container">
+
+                <p class="eyebrow">WE ARE HERE TO HELP</p>
+
+                <h1>CONTACT US</h1>
+
+                <p>
+                    Get in touch with the Northern Bukidnon State
+                    College ROTC Unit for inquiries, assistance,
+                    and additional information.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOCATION AND LEAFLET MAP -->
+        <section class="section location-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">FIND OUR LOCATION</p>
+
+                    <h2>Visit Northern Bukidnon State College</h2>
+
+                    <p>
+                        Discover where the NBSC ROTC Unit is located
+                        in Kihare, Tankulan, Manolo Fortich, Bukidnon.
+                    </p>
+
+                </div>
+
+                <div class="location-layout">
+
+                    <!-- LOCATION DETAILS -->
+                    <div class="location-info">
+
+                        <p class="eyebrow">OUR LOCATION</p>
+
+                        <h3>NBSC ROTC UNIT</h3>
+
+                        <p>
+                            <strong>
+                                10th Regional Community Defense Group
+                            </strong>
+                            <br>
+                            <strong>
+                                1003rd Community Defense Center
+                            </strong>
+                        </p>
+
+                        <p>
+                            <strong>Address</strong><br>
+                            Kihare, Tankulan, Manolo Fortich,
+                            Bukidnon, Philippines.
+                        </p>
+
+                        <p>
+                            <strong>Institution</strong><br>
+                            Northern Bukidnon State College
+                        </p>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Northern+Bukidnon+State+College+Kihare+Manolo+Fortich"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-primary">
+
+                            Get Directions →
+
+                        </a>
+
+                    </div>
+
+                    <!-- LEAFLET MAP -->
+                    <div class="location-map">
+
+                        <div id="nbsc-map"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT INFORMATION -->
+        <section class="section contact-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">GET IN TOUCH</p>
+
+                    <h2>Contact Information</h2>
+
+                    <p>
+                        For inquiries, concerns, and additional
+                        information about the NBSC ROTC Unit,
+                        you may contact us through the following channels.
+                    </p>
+
+                </div>
+
+                <div class="contact-information-grid">
+
+                    <!-- ROTC UNIT CONTACT -->
+                    <article class="contact-information-card">
+
+                        <div class="contact-photo">
+
+                            <img src="images/nbscrotcu_logo.png"
+                                alt="NBSC ROTC Unit logo">
+
+                        </div>
+
+                        <p class="eyebrow">UNIT CONTACT</p>
+
+                        <h3>NBSC ROTC UNIT</h3>
+
+                        <div class="contact-detail">
+
+                            <strong>Email Address</strong>
+
+                            <a href="mailto:rotc@nbsc.edu.ph">
+                                rotc@nbsc.edu.ph
+                            </a>
+
+                        </div>
+
+                        <div class="contact-detail">
+
+                            <strong>Facebook Page</strong>
+
+                            <a href="https://web.facebook.com/profile.php?id=100089519390303"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                NBSC ROTC UNIT
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ADMINISTRATIVE ASSISTANT -->
+                    <article class="contact-information-card">
+
+                        <div class="contact-photo">
+
+                            <img src="images/admin-asst.png"
+                                alt="Mary Rose P. Soberano">
+
+                        </div>
+
+                        <p class="eyebrow">
+                            ADMINISTRATIVE ASSISTANCE
+                        </p>
+
+                        <h3>MARY ROSE P. SOBERANO</h3>
+
+                        <p class="contact-position">
+                            Administrative Assistant<br>
+                            National Service Training Program (NSTP)
+                        </p>
+
+                        <div class="contact-detail">
+
+                            <strong>Office Address</strong>
+
+                            <p>
+                                Northern Bukidnon State College<br>
+                                Kihare, Tankulan, Manolo Fortich<br>
+                                Bukidnon, 8703, Philippines
+                            </p>
+
+                        </div>
+
+                        <div class="contact-detail">
+
+                            <strong>Email Address</strong>
+
+                            <a href="mailto:mpsoberano@nbsc.edu.ph">
+                                mpsoberano@nbsc.edu.ph
+                            </a>
+
+                        </div>
+
+                        <div class="contact-detail">
+
+                            <strong>Facebook Page</strong>
+
+                            <a href="https://web.facebook.com/nbscnstp"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                NBSC NSTP
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT DISCLAIMER -->
+        <section class="section container">
+
+            <p class="notice">
+
+                <strong>Project note:</strong>
+
+                This is an academic front-end website project.
+                It is not an official government or college
+                communication channel unless formally authorized.
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+
+                <strong>NBSC ROTC UNIT</strong>
+
+                <p>Northern Bukidnon State College</p>
+
+            </div>
+
+            <p class="footer-motto">
+                “HONOR. DUTY. PATRIOTISM.”
+            </p>
+
         </div>
-        <form id="contactForm" class="contact-form" novalidate>
-          <h2>Send a Message</h2>
-          <div class="form-field"><label for="fullName">Full Name</label><input type="text" id="fullName" name="fullName" autocomplete="name" required minlength="2" placeholder="Enter your full name"><small class="field-error" id="nameError"></small></div>
-          <div class="form-field"><label for="email">Email Address</label><input type="email" id="email" name="email" autocomplete="email" required placeholder="name@example.com"><small class="field-error" id="emailError"></small></div>
-          <div class="form-field"><label for="subject">Subject</label><input type="text" id="subject" name="subject" required minlength="3" placeholder="Enter the subject"><small class="field-error" id="subjectError"></small></div>
-          <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Write your message"></textarea><small class="field-error" id="messageError"></small></div>
-          <button class="btn btn-primary" type="submit">Submit Message</button>
-          <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
-          <p class="form-note">Demonstration form only. This static website does not send or store messages.</p>
-        </form>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><strong>NBSC ROTC UNIT</strong><p>Northern Bukidnon State College</p></div><p class="footer-motto">“Serve. Lead. Inspire.”</p><div class="footer-links"><a href="home.html">Home</a><a href="aboutUs.html">About</a><a href="gallery.html">Gallery</a></div></div><div class="footer-bottom"><p>© <span class="current-year">2026</span> NBSC ROTC Unit. Student website project.</p></div></footer>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span class="current-year">2026</span>
+                NBSC ROTC Unit. Student website project.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- LEAFLET JAVASCRIPT -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
+    <!-- MAP INITIALIZATION -->
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const mapElement = document.getElementById("nbsc-map");
+
+            if (!mapElement || typeof L === "undefined") {
+                return;
+            }
+
+            const nbscLocation = [
+                8.359661438989187,
+                124.86915598623521
+            ];
+
+            // CREATE MAP
+            const map = L.map("nbsc-map").setView(nbscLocation, 16);
+
+            // OPEN STREET MAP
+            L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+                    attribution:
+                        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+                }
+            ).addTo(map);
+
+            // NBSC MARKER
+            const nbscMarker = L.marker(nbscLocation).addTo(map);
+
+            // MARKER POPUP
+            nbscMarker.bindPopup(`
+                <div class="map-popup">
+
+                    <img
+                        src="images/rotc-office.png"
+                        alt="NBSC ROTC Office"
+                        class="map-popup-image"
+                    >
+
+                    <strong>
+                        NORTHERN BUKIDNON STATE COLLEGE
+                    </strong>
+
+                    <p>ROTC OFFICE</p>
+
+                    <small>
+                        Kihare, Tankulan, Manolo Fortich,
+                        Bukidnon, Philippines.
+                    </small>
+
+                </div>
+            `);
+
+        });
+
+    </script>
+
 </body>
 </html>

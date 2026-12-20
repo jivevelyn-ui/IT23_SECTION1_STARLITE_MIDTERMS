@@ -1,54 +1,401 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Photo gallery of NBSC ROTC Unit activities.">
-  
-  <title>Gallery | NBSC ROTC Unit</title>
-  <link rel="stylesheet" href="style.css"><script src="javascript.js" defer>
 
-  </script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Photo highlights and memorable moments from the NBSC ROTC Unit.">
+
+    <title>Photo Highlights | NBSC ROTC Unit</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
-    <a class="brand" href="home.html"><img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit logo">
-        <span>
-            <strong>NBSC ROTC UNIT</strong>
-            <small>Northern Bukidnon State College</small>
-        </span>
-    
-    </a>
-    
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
-    <ul class="nav-links" id="primary-nav"><li><a href="home.html">Home</a></li><li><a href="aboutUs.html">About Us</a></li><li><a href="activities.html">Activities</a></li><li><a href="news.html">News</a></li><li><a class="active" aria-current="page" href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
-    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button>
-  </nav></header>
-  <main id="main">
-    <section class="page-hero"><div class="container"><p class="eyebrow">CAPTURING EVERY MOMENT</p><h1>PHOTO GALLERY</h1><p>A visual collection of NBSC ROTC activities and events.</p></div></section>
-    <section class="section container">
-      <div class="section-heading"><p class="eyebrow">OUR MOMENTS</p><h2>Activity Highlights</h2><p>Select a category or open a photograph to view it larger.</p></div>
-      <div class="gallery-filters" role="group" aria-label="Filter gallery">
-        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
-        <button class="filter-btn" type="button" data-filter="training" aria-pressed="false">Training</button>
-        <button class="filter-btn" type="button" data-filter="ceremony" aria-pressed="false">Ceremonies</button>
-        <button class="filter-btn" type="button" data-filter="community" aria-pressed="false">Community</button>
-      </div>
-      <div class="gallery-grid">
-        <figure class="gallery-item" data-category="training"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC training activity"><img src="images/background.png" alt="Cadets participating in a training activity" loading="lazy"><span>ROTC Training</span></button></figure>
-        <figure class="gallery-item" data-category="ceremony"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC ceremony"><img src="images/background.png" alt="Cadets participating in a formal ceremony" loading="lazy"><span>Unit Ceremony</span></button></figure>
-        <figure class="gallery-item" data-category="community"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC community activity"><img src="images/background.png" alt="Participants during a community activity" loading="lazy"><span>Community Activity</span></button></figure>
-        <figure class="gallery-item" data-category="training"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC unit activity"><img src="images/background.png" alt="Group of cadets at a unit activity" loading="lazy"><span>Unit Activity</span></button></figure>
-        <figure class="gallery-item" data-category="ceremony"><button class="gallery-open" type="button" data-image="images/nbscrotcu_logo.png" data-caption="Organizational identification"><img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit emblem" loading="lazy"><span>NBSC ROTC Emblem</span></button></figure>
-        <figure class="gallery-item" data-category="community"><button class="gallery-open" type="button" data-image="images/background.png" data-caption="NBSC ROTC community participation"><img src="images/background.png" alt="Community participation placeholder image" loading="lazy"><span>Community Participation</span></button></figure>
-      </div>
-      <p class="notice">Replace sample and placeholder images with photographs you are permitted to use. Add accurate captions and photo credits where needed.</p>
-    </section>
-  </main>
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded gallery image" hidden>
-    <button class="lightbox-close" type="button" aria-label="Close image viewer">×</button>
-    <img id="lightboxImage" src="" alt=""><p id="lightboxCaption"></p>
-  </div>
-  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><strong>NBSC ROTC UNIT</strong><p>Northern Bukidnon State College</p></div><p class="footer-motto">“Serve. Lead. Inspire.”</p><div class="footer-links"><a href="aboutUs.html">About</a><a href="news.html">News</a><a href="contact.html">Contact</a></div></div><div class="footer-bottom"><p>© <span class="current-year">2026</span> NBSC ROTC Unit. Student website project.</p></div></footer>
+
+<body class="gallery-page">
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a class="brand" href="home.html">
+                <img src="images/nbscrotcu_logo.png" alt="NBSC ROTC Unit logo">
+
+                <span>
+                    <strong>NBSC ROTC UNIT</strong>
+                    <small>Northern Bukidnon State College</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="primary-nav">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="aboutUs.html">About Us</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a class="active" aria-current="page" href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle"
+                    type="button"
+                    aria-label="Switch to dark theme"
+                    title="Toggle color theme">
+                ◐
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main id="main">
+
+        <!-- PAGE HERO -->
+        <section class="page-hero gallery-hero">
+            <div class="container">
+                <p class="eyebrow">CAPTURING EVERY MOMENT</p>
+
+                <h1>PHOTO GALLERY</h1>
+
+                <p>
+                    A visual collection of NBSC ROTC activities,
+                    experiences, and memorable moments.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- PHOTO HIGHLIGHTS -->
+        <section class="section container gallery-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">OUR MOMENTS</p>
+
+                <h2>Activity Highlights</h2>
+
+                <p>
+                    Explore the moments and experiences of the
+                    NBSC ROTC Unit. Select a photo to view it larger.
+                </p>
+            </div>
+
+
+            <!-- PINTEREST-STYLE PHOTO GRID -->
+            <div class="gallery-grid">
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 1 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik1.jpg"
+                             alt="NBSC ROTC activity photo 1"
+                             loading="lazy">
+                        <span class="gallery-caption">ROTC cadet conducting a rifle 
+                          inspection during an Weapons Training lecture.</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 2 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik2.jpg"
+                             alt="NBSC ROTC activity photo 2"
+                             loading="lazy">
+                        <span class="gallery-caption">NBSC-ROTC Honor Guards and Color
+                           Guards during the 16th Commencement Exercises.</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 3 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik3.jpg"
+                             alt="NBSC ROTC activity photo 3"
+                             loading="lazy">
+                        <span class="gallery-caption">ROTC cadet performing Squad Unit
+                           Tactics (SUT) during Welcome Week.</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 4 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik4.jpg"
+                             alt="NBSC ROTC activity photo 4"
+                             loading="lazy">
+                        <span class="gallery-caption">ROTC cadet performing Squad Unit 
+                          Tactics (SUT) during Welcome Week./span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 5 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik5.jpg"
+                             alt="NBSC ROTC activity photo 5"
+                             loading="lazy">
+                        <span class="gallery-caption">ROTC cadets participating in Drills and Ceremonies training.</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 6 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik6.jpg"
+                             alt="NBSC ROTC activity photo 6"
+                             loading="lazy">
+                        <span class="gallery-caption">ROTC cadets participating in Drills and Ceremonies training.</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 7 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik7.jpg"
+                             alt="NBSC ROTC activity photo 7"
+                             loading="lazy">
+                        <span class="gallery-caption">NBSC-ROTC Honor Guards and Color
+                           Guards during the ITE Pinning Ceremony.</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 8 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik8.jpg"
+                             alt="NBSC ROTC activity photo 8"
+                             loading="lazy">
+                        <span class="gallery-caption">NBSC-ROTC Honor Guards and Color
+                           Guards during the ITE Pinning Ceremony.</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 9 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik9.jpg"
+                             alt="NBSC ROTC activity photo 9"
+                             loading="lazy">
+                        <span class="gallery-caption">NBSC ROTCU UNITED SYMPHONIC CORPS</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="Photo 10 — NBSC ROTC Unit activity.">
+                        <img src="pitik-gallery/pitik10.jpg"
+                             alt="NBSC ROTC activity photo 10"
+                             loading="lazy">
+                        <span class="gallery-caption">Accounting and Reporting</span>
+                    </button>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <button class="gallery-open"
+                            type="button"
+                            data-caption="NBSC ROTC Unit emblem.">
+                        <img src="pitik-gallery/sut.jpg"
+                             alt="NBSC ROTC Unit emblem"
+                             loading="lazy">
+                        <span class="gallery-caption">ROTC cadet performing Squad Unit
+                           Tactics (SUT) during Welcome Week.</span>
+                    </button>
+                </figure>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div class="lightbox"
+         id="lightbox"
+         role="dialog"
+         aria-modal="true"
+         aria-label="Expanded gallery image"
+         aria-hidden="true"
+         hidden>
+
+        <button class="lightbox-close"
+                type="button"
+                aria-label="Close image viewer">
+            ×
+        </button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+
+            <p id="lightboxCaption"></p>
+        </div>
+
+   
+            </div>
+
+        </section>
+
+        <!-- PROJECT DISCLAIMER -->
+        <section class="section container">
+            <p class="notice">
+                <strong>Project note:</strong>
+                This is an academic front-end website project.
+                It is not an official government or college
+                communication channel unless formally authorized.
+            </p>
+        </section>
+
+    </main>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div class="lightbox"
+         id="lightbox"
+         role="dialog"
+         aria-modal="true"
+         aria-label="Expanded gallery image"
+         aria-hidden="true"
+         hidden>
+
+        <button class="lightbox-close"
+                type="button"
+                aria-label="Close image viewer">
+            ×
+        </button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+            <p id="lightboxCaption"></p>
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <strong>NBSC ROTC UNIT</strong>
+                <p>Northern Bukidnon State College</p>
+            </div>
+
+            <p class="footer-motto">
+                “HONOR. DUTY. PATRIOTISM.”
+            </p>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span class="current-year">2026</span>
+                NBSC ROTC Unit. Student website project.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- GALLERY LIGHTBOX SCRIPT -->
+    <script>
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImage = document.getElementById("lightboxImage");
+        const lightboxCaption = document.getElementById("lightboxCaption");
+        const lightboxClose = document.querySelector(".lightbox-close");
+
+        const galleryButtons = document.querySelectorAll(".gallery-open");
+
+        let previousFocus = null;
+
+        function openGalleryImage(button) {
+            const image = button.querySelector("img");
+
+            if (!image || !lightbox) return;
+
+            previousFocus = button;
+
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+
+            lightboxCaption.textContent =
+                button.querySelector(".gallery-caption")?.textContent.trim()
+                || "NBSC ROTC Unit photo highlight.";
+
+            lightbox.hidden = false;
+            lightbox.setAttribute("aria-hidden", "false");
+
+            document.body.classList.add("lightbox-open");
+
+            lightboxClose.focus();
+        }
+
+        function closeGalleryImage() {
+            if (!lightbox || lightbox.hidden) return;
+
+            lightbox.hidden = true;
+            lightbox.setAttribute("aria-hidden", "true");
+
+            lightboxImage.src = "";
+            lightboxCaption.textContent = "";
+
+            document.body.classList.remove("lightbox-open");
+
+            if (previousFocus) {
+                previousFocus.focus();
+            }
+        }
+
+        galleryButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                openGalleryImage(button);
+            });
+        });
+
+        lightboxClose.addEventListener("click", closeGalleryImage);
+
+        lightbox.addEventListener("click", event => {
+            if (event.target === lightbox) {
+                closeGalleryImage();
+            }
+        });
+
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape" && !lightbox.hidden) {
+                closeGalleryImage();
+            }
+        });
+    </script>
+
 </body>
 </html>
